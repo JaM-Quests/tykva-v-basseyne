@@ -4,7 +4,7 @@ First-person 3D pool escape game, originally created in ChatGPT Sites.
 
 ## Deployment target
 
-- GitHub repository: `IvanBoyko/tykva-v-basseyne`
+- GitHub repository: `JaM-Quests/tykva-v-basseyne`
 - Production branch: `main`
 - Netlify team: `Softmill`
 - Existing Netlify project: [tykva-v-basseyne](https://app.netlify.com/projects/tykva-v-basseyne)
